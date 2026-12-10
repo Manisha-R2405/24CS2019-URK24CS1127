@@ -2,7 +2,7 @@
 
 
 
-Course Code: 24CS2019  
+Course Code: 24CS2019
 
 Experiment Number: 01
 
@@ -16,7 +16,7 @@ To perform basic Git operations.
 
 \## Student Details
 
-Name: MANISHA R  
+Name: MANISHA R
 
 Register Number: URK24CS1127
 
